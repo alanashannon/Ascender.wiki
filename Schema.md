@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## projects
+## `projects`
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
@@ -40,7 +40,7 @@
 * `author_id` references `users`
 * `category_id` references `categories`
 
-## categories
+## `categories`
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -50,7 +50,7 @@
 
 * index on `category_name`
 
-## rewards
+## `rewards`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
@@ -66,7 +66,7 @@
 * index on `project_id, unique: true`
 * `project_id` references `projects`
 
-## backings
+## `backings`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
