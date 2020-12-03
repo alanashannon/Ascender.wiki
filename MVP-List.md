@@ -11,7 +11,7 @@ Flying-Start, a Kickstarter clone, is a crowdfunding platform that allows users 
 
 ### 3. Projects (12/10/2020, 2 days)
 * Logged in users can create projects
-* Logged in users can edit an existing project
+* Logged in users can edit or delete their own project
 * Users can view others' projects
 
 ### 4. Backing projects and rewards (12/12/2020, 2 days)
