@@ -21,7 +21,7 @@
 * `DELETE /api/projects/:id` - delete a project
 
 ### `categories`
-* `GET /api/categories` - returns list of categories
+* `GET /api/category` - returns list of categories
 
 ### `rewards`
 * `GET /api/projects/rewards/:id` - returns a project's rewards
