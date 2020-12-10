@@ -1,6 +1,6 @@
 # MVP List
 
-Flying-Start, a Kickstarter clone, is a crowdfunding platform that allows users to promote and raise money for their own projects as well as support other users' projects. 
+Ascender, a Kickstarter clone, is a crowdfunding platform that allows users to promote and raise money for their own projects as well as support other users' projects. 
 
 ### 1. Hosting on Heroku (12/07/2020)
 
