@@ -1,8 +1,8 @@
-Welcome to the Flying-Start wiki!
+Welcome to the Ascender wiki!
 
-# Flying-Start Design Documents
+# Ascender Design Documents
 
-[Flying-Start Live](https://flyingstart.herokuapp.com/)
+[Ascender Live](https://project-ascender.herokuapp.com/)
 
 * [MVP List](https://github.com/alanashannon/Flying-Start/wiki/MVP-List)
 * [Schema](https://github.com/alanashannon/Flying-Start/wiki/Schema)
